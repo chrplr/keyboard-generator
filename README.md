@@ -52,3 +52,10 @@ grep -rhoE 'SCANCODE_[A-Z0-9_]+' ../soccer-go/*.go | sort -u
 diagram; `Esc` is handled globally by the pgzgo harness (`app.go`), so every game
 highlights it as Quit. Update the `GAMES` entry, rerun the generator, and commit
 the regenerated `keyboard.svg` in the affected game repo.
+
+## License
+
+Copyright (C) 2026 Christophe Pallier.
+
+Licensed under the [Apache License, Version 2.0](LICENSE)
+(`SPDX-License-Identifier: Apache-2.0`).

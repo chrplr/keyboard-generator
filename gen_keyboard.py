@@ -1,4 +1,8 @@
 #!/usr/bin/env python3
+# Copyright (C) 2026 Christophe Pallier
+#
+# SPDX-License-Identifier: Apache-2.0
+
 """Generate per-game US-keyboard control diagrams (SVG) for the pygame-classic-games ports.
 
 Why this exists
